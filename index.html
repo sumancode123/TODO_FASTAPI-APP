@@ -1,0 +1,32 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>FastAPI + MongoDB Demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+          crossorigin="anonymous">
+  </head>
+  <body class="container mt-5">
+    <h1 class="text-primary">MongoDB Document</h1>
+
+    {% if docs %}
+      <div class="card p-3">
+        <p><strong>ID:</strong> {{ docs._id }}</p>
+        <p><strong>Node:</strong> {{ docs.node }}</p>
+      </div>
+    {% else %}
+      <p class="text-danger">No data found.</p>
+    {% endif %}
+
+    <h3>MongoDB Document</h3>
+{% if docs %}
+  <p>ID: {{ docs._id }}</p>
+  <p>Node: {{ docs.node }}</p>
+{% else %}
+  <p>No data found</p>
+{% endif %}
+  </body>
+</html>
